@@ -947,8 +947,6 @@ means:
 
 > address of x
 
-
-
 *
 
 Dereference operator.
@@ -958,9 +956,6 @@ Dereference operator.
 means:
 
 > value at the address stored in p
-
-
-
 
 ---
 
@@ -1030,9 +1025,6 @@ s.age = 20;
 s.marks = 90;
 
 Access using:
-
-.
-
 
 ---
 
@@ -1147,7 +1139,6 @@ Student s("Swaliya");
 
 cout << s.name;
 
-
 ---
 
 42. Destructor
@@ -1256,14 +1247,13 @@ A     B
 
 Hierarchical
 
-A
+    A
    / \
   B   C
 
 Hybrid
 
 Combination of multiple inheritance types.
-
 
 ---
 
@@ -1283,8 +1273,6 @@ Runtime polymorphism
 Function overriding
 
 Virtual functions
-
-
 
 ---
 

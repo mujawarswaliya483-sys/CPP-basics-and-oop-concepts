@@ -21,9 +21,6 @@ For DSA, the most important C++ concepts are:
 
 > Variables → Conditions → Loops → Functions → Arrays → Strings → Pointers → References → Structures → Classes → STL → DSA
 
-
-
-
 ---
 
 2. Basic Structure of a C++ Program

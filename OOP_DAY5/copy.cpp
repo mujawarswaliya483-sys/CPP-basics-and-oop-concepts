@@ -9,7 +9,6 @@ private:
 	string subject;
 	float salary;
 	
-
 public:
 	Teacher(){
 		name="sanika";
@@ -24,14 +23,17 @@ public:
 		this->salary=salary;
 	}
 
-	Teacher(Teaher &orgobj){ //pass by referrence
+	Teacher(Teacher &orgobj){ //pass by referrence
 		cout<<"I am custom copy constructor...\n";
 		this->name = orgObj.name;
-        this->dep = orgObj.dept;
+        this->dept = orgObj.dept;
         this->subject=orgObj.subject;
         this->salary=orgObj.salary;
 	}
-	void changeDep()
+	void changeDep(){
+		dept = "aiml";
+	}
+
 	void getInfo(){
 		cout<<"name:"<<name<<endl;
 		cout<<"dept:"<<dept<<endl;

@@ -42,9 +42,9 @@ public:
 
 int main(){
 	Student s1("swaliya",90,100);
-	// s1.name="rahul";
-	// s1.age=29;
-	// s1.rollNo=89;
-	s1.getInfo();
+	 s1.name="rahul";
+	 s1.age=29;
+	 s1.rollNo=89;
+	 s1.getInfo();
 	return 0;
 }

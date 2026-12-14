@@ -195,7 +195,6 @@ protected
 
 They control who can access class members.
 
-
 ---
 
 7. public
@@ -390,7 +389,6 @@ car.start();
 
 You don't need to know every internal operation required to start the engine.
 
-
 ---
 
 13. Encapsulation vs Abstraction
@@ -575,7 +573,7 @@ Destructor has a ~ before the class name.
 
 20. Constructor vs Destructor
 
-Constructor	Destructor
+Constructor	              Destructor
 
 Initializes object	Cleans up object/resources
 Same name as class	~ + class name
@@ -618,8 +616,6 @@ this->age
 means:
 
 > current object's age
-
-
 
 while:
 
@@ -753,7 +749,7 @@ class C : public A, public B
 
 One parent → multiple children.
 
-A
+      A
      / \
     B   C
 
@@ -816,8 +812,6 @@ Main examples:
 Function overloading
 
 Operator overloading
-
-
 
 ---
 
